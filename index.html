@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1">
+        <title>Конструктор блоков сайта — 5 стилей дизайна</title>
+        <meta name="description"
+            content="Конструктор блоков для сайта в пяти стилях дизайна: выбери шаблон и стиль, заполни содержимое и скопируй готовый HTML и CSS.">
+        <meta name="author"
+            content="Абдулкахаров Камронбек">
+        <meta name="theme-color"
+            content="#2f5bff">
+        <meta property="og:type"
+            content="website">
+        <meta property="og:title"
+            content="Конструктор блоков сайта — 5 стилей дизайна">
+        <meta property="og:description"
+            content="Собери блок для сайта в одном из пяти стилей и скопируй готовый HTML и CSS.">
+        <meta property="og:locale"
+            content="ru_RU">
+        <link rel="icon"
+            href="img/favicon.png">
+        <link rel="apple-touch-icon"
+            href="img/favicon.png">
+        <link rel="preconnect"
+            href="https://fonts.googleapis.com">
+        <link rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossorigin>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+        <link rel="stylesheet"
+            href="css/app.css">
+        <script src="js/data.js" defer></script>
+        <script src="js/render.js" defer></script>
+        <script src="js/editor.js" defer></script>
+        <script src="js/main.js" defer></script>
+    </head>
+    <body>
+        <header class="app-header">
+            <span class="app-logo">
+                <span class="dot dot--aero"></span>
+                <span class="dot dot--minimal"></span>
+                <span class="dot dot--y2k"></span>
+                <span class="dot dot--brutal"></span>
+                <span class="dot dot--memphis"></span>
+            </span>
+            <h1 class="app-title">Конструктор блоков</h1>
+            <nav class="app-nav">
+                <a href="#settings">Настройки</a>
+                <a href="#preview">Превью</a>
+                <a href="#code">Код</a>
+            </nav>
+        </header>
+        <div class="app">
+
+            <aside class="panel" id="settings">
+                <section class="panel-step">
+                    <h2 class="step-title">1. Шаблон</h2>
+                    <div class="templates">
+                        <button class="template is-selected" type="button" data-template="hero">
+                            <span class="template-sketch sketch-hero">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            Главный экран
+                        </button>
+                        <button class="template" type="button" data-template="cards">
+                            <span class="template-sketch sketch-cards">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            Карточки
+                        </button>
+                        <button class="template" type="button" data-template="form">
+                            <span class="template-sketch sketch-form">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            Форма
+                        </button>
+                        <button class="template" type="button" data-template="header">
+                            <span class="template-sketch sketch-header">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </span>
+                            Шапка сайта
+                        </button>
+                    </div>
+                </section>
+
+                <section class="panel-step">
+                    <h2 class="step-title">2. Стиль</h2>
+                    <div class="styles">
+                        <button class="style-chip" type="button" data-style="aero">
+                            <span class="dot dot--aero"></span> Frutiger Aero
+                        </button>
+                        <button class="style-chip is-selected" type="button" data-style="minimal">
+                            <span class="dot dot--minimal"></span> Минимализм
+                        </button>
+                        <button class="style-chip" type="button" data-style="y2k">
+                            <span class="dot dot--y2k"></span> Y2K
+                        </button>
+                        <button class="style-chip" type="button" data-style="brutal">
+                            <span class="dot dot--brutal"></span> Брутализм
+                        </button>
+                        <button class="style-chip" type="button" data-style="memphis">
+                            <span class="dot dot--memphis"></span> Memphis
+                        </button>
+                    </div>
+                </section>
+
+                <section class="panel-step">
+                    <h2 class="step-title">3. Содержимое</h2>
+
+                    <div class="field-group is-active" data-template="hero">
+                        <label class="field">Надпись над заголовком
+                            <input class="input" type="text" data-key="kicker" maxlength="40">
+                        </label>
+                        <label class="field">Заголовок *
+                            <input class="input" type="text" data-key="title" maxlength="60" required>
+                            <span class="error-text" hidden>Заполни это поле</span>
+                        </label>
+                        <label class="field">Текст
+                            <textarea class="input" rows="2" data-key="text" maxlength="160"></textarea>
+                        </label>
+                    </div>
+
+                    <div class="field-group" data-template="cards">
+                        <label class="field">Надпись над заголовком
+                            <input class="input" type="text" data-key="kicker" maxlength="40">
+                        </label>
+                        <label class="field">Заголовок *
+                            <input class="input" type="text" data-key="title" maxlength="60" required>
+                            <span class="error-text" hidden>Заполни это поле</span>
+                        </label>
+                    </div>
+
+                    <div class="field-group" data-template="form">
+                        <label class="field">Заголовок *
+                            <input class="input" type="text" data-key="title" maxlength="60" required>
+                            <span class="error-text" hidden>Заполни это поле</span>
+                        </label>
+                        <label class="field">Текст
+                            <textarea class="input" rows="2" data-key="text" maxlength="160"></textarea>
+                        </label>
+                        <label class="field">Текст кнопки *
+                            <input class="input" type="text" data-key="button" maxlength="30" required>
+                            <span class="error-text" hidden>Заполни это поле</span>
+                        </label>
+                    </div>
+
+                    <div class="field-group" data-template="header">
+                        <label class="field">Логотип *
+                            <input class="input" type="text" data-key="logo" maxlength="30" required>
+                            <span class="error-text" hidden>Заполни это поле</span>
+                        </label>
+                        <label class="field">Текст кнопки
+                            <input class="input" type="text" data-key="button" maxlength="30">
+                        </label>
+                        <label class="field">Ссылка кнопки
+                            <input class="input" type="text" data-key="link" maxlength="100">
+                        </label>
+                    </div>
+
+                    <div class="field">
+                        <span class="list-title">Кнопки</span>
+                        <div class="item-list"></div>
+                        <button class="add-btn" type="button">
+                            + Добавить кнопку
+                        </button>
+                    </div>
+                </section>
+            </aside>
+
+            <main class="workspace">
+                <section class="card preview" id="preview">
+                    <div class="card-bar">
+                        <h2 class="card-title">Превью</h2>
+                        <span class="muted">Главный экран . Frutiger Aero</span>
+                        <span class="credits">Изображения: фон - Freepik; рыбка, пузырь - Pinterest</span>
+                    </div>
+                    <div class="preview-scroll">
+                        <iframe class="preview-frame" title="Превью блока"></iframe>
+                    </div>
+                </section>
+
+                <div class="card code" id="code">
+                    <div class="card-bar card-bar--dark">
+                        <button class="tab is-active" type="button" data-tab="html">HTML</button>
+                        <button class="tab" type="button" data-tab="css">CSS</button>
+                        <button class="copy-btn" type="button">Скопировать код</button>
+                    </div>
+                    <pre class="code-view"><code>&lt;!-- Здесь появится код блока --&gt;</code></pre>
+                    <p class="code-images"></p>
+                </div>
+            </main>
+
+        </div>
+        <footer class="app-footer">
+            Экзаменационный проект по дисциплине <span>«Web-дизайн»</span>. Абдулкахаров Камронбек, группа <span>ИТР 25-311-11</span>, 2026
+        </footer>
+    </body>
+</html>

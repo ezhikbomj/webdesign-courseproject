@@ -1,0 +1,268 @@
+.style-memphis {
+    font-family: "Rubik", Arial, sans-serif;
+    background: url("img/memphis-blobs.svg"), #fff;
+    color: #111;
+}
+
+.style-memphis .block-kicker {
+    width: fit-content;
+    padding: 2px 12px;
+    border: 3px solid #111;
+    border-radius: 999px;
+    background: #ffd23f;
+    font-weight: 700;
+    transform: rotate(-2deg);
+}
+
+.style-memphis .block-title {
+    font-weight: 900;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.style-memphis .block-btn {
+    padding: 12px 26px;
+    border: 3px solid #111;
+    border-radius: 999px;
+    background: #ff8a80;
+    box-shadow: 4px 4px 0 #111;
+    color: #111;
+    font-weight: 700;
+}
+
+.style-memphis .block-btn:hover {
+    background: #ffd23f;
+    transform: rotate(-3deg) scale(1.05);
+}
+
+.style-memphis .block-btn--ghost {
+    background: #fff;
+}
+
+/* Главный экран */
+.style-memphis.block--hero {
+    padding: 32px 48px 48px;
+}
+
+.style-memphis.block--hero .block-inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: 16px 40px;
+    padding: 40px;
+    border: 4px solid #111;
+    background: #fff;
+    box-shadow: 14px 14px 0 #ff8a80;
+}
+
+.style-memphis.block--hero .block-inner::before {
+    content: "";
+    position: absolute;
+    top: 70px;
+    left: 260px;
+    width: 180px;
+    height: 180px;
+    border: 4px solid #111;
+    border-radius: 50%;
+    background: #ffd23f;
+}
+
+.style-memphis.block--hero .block-kicker,
+.style-memphis.block--hero .block-title {
+    position: relative;
+    grid-column: 1;
+}
+
+.style-memphis.block--hero .block-title {
+    font-size: 56px;
+}
+
+.style-memphis.block--hero .block-body {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 28px;
+    border: 3px solid #111;
+    border-radius: 28px 28px 28px 0;
+    background: #a8ebd8;
+    box-shadow: 6px 6px 0 #111;
+    transform: rotate(3deg);
+}
+
+.style-memphis.block--hero .block-actions {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Карточки */
+.style-memphis.block--cards {
+    padding: 28px 48px 40px;
+}
+
+.style-memphis.block--cards .block-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 28px 40px 36px;
+    border: 4px solid #111;
+    background: #fff;
+    box-shadow: 14px 14px 0 #ff8a80;
+}
+
+.style-memphis.block--cards .block-title {
+    font-size: 44px;
+}
+
+.style-memphis.block--cards .block-title::after {
+    content: "";
+    display: block;
+    width: 180px;
+    height: 24px;
+    margin-top: 12px;
+    background: url("img/memphis-squiggle.svg") left center repeat-x;
+}
+
+.style-memphis .block-cards {
+    gap: 28px;
+    margin-top: 16px;
+}
+
+.style-memphis .block-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 24px;
+    border: 3px solid #111;
+    border-radius: 20px;
+    background: #ff8a80;
+    box-shadow: 6px 6px 0 #111;
+    transform: rotate(-2deg);
+    transition: transform 0.2s;
+}
+
+.style-memphis .block-card:nth-child(3n + 2) {
+    background: #ffd23f;
+    transform: rotate(2deg);
+}
+
+.style-memphis .block-card:nth-child(3n) {
+    background: #a8ebd8;
+}
+
+.style-memphis .block-card:hover {
+    transform: rotate(0) translateY(-4px);
+}
+
+.style-memphis .block-card-title {
+    font-size: 22px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+/* Форма */
+.style-memphis.block--form {
+    padding: 20px 48px 32px;
+}
+
+.style-memphis.block--form .block-inner {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
+    gap: 40px;
+    padding: 28px 40px;
+    border: 4px solid #111;
+    background: #fff;
+    box-shadow: 14px 14px 0 #ff8a80;
+}
+
+.style-memphis.block--form .block-head {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.style-memphis.block--form .block-title {
+    font-size: 44px;
+}
+
+.style-memphis .block-form {
+    gap: 12px;
+}
+
+.style-memphis .block-field {
+    gap: 6px;
+    font-weight: 700;
+}
+
+.style-memphis .block-input {
+    padding: 8px 14px;
+    border: 3px solid #111;
+    border-radius: 12px;
+    background: #fff;
+    resize: vertical;
+    transition: background-color 0.2s;
+}
+
+.style-memphis .block-input:focus {
+    outline: none;
+    background: #fff7d6;
+    box-shadow: 4px 4px 0 #111;
+}
+
+.style-memphis .block-form .block-btn {
+    align-self: flex-start;
+}
+
+/* Шапка сайта */
+.style-memphis.block--header {
+    padding: 20px 32px;
+}
+
+.style-memphis.block--header .block-inner {
+    gap: 32px;
+    padding: 10px 10px 10px 24px;
+    border: 3px solid #111;
+    border-radius: 999px;
+    background: #fff;
+    box-shadow: 6px 6px 0 #111;
+}
+
+.style-memphis .block-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.style-memphis .block-logo::before {
+    content: "";
+    width: 22px;
+    height: 22px;
+    border: 3px solid #111;
+    border-radius: 50%;
+    background: #ffd23f;
+}
+
+.style-memphis .block-nav {
+    gap: 6px;
+}
+
+.style-memphis .block-link {
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: background-color 0.2s;
+}
+
+.style-memphis .block-link:hover {
+    background: #a8ebd8;
+}
+
+.style-memphis.block--header .block-btn {
+    padding: 10px 22px;
+}

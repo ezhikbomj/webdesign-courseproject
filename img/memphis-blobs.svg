@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" fill="#111">
+  <ellipse cx="18" cy="16" rx="10" ry="6" transform="rotate(30 18 16)"/>
+  <ellipse cx="52" cy="12" rx="8" ry="5" transform="rotate(-20 52 12)"/>
+  <ellipse cx="88" cy="20" rx="12" ry="7" transform="rotate(10 88 20)"/>
+  <ellipse cx="122" cy="14" rx="7" ry="5" transform="rotate(45 122 14)"/>
+  <ellipse cx="30" cy="46" rx="7" ry="9" transform="rotate(-30 30 46)"/>
+  <ellipse cx="70" cy="44" rx="11" ry="6" transform="rotate(60 70 44)"/>
+  <ellipse cx="110" cy="50" rx="9" ry="7" transform="rotate(-15 110 50)"/>
+  <ellipse cx="14" cy="78" rx="9" ry="6" transform="rotate(80 14 78)"/>
+  <ellipse cx="48" cy="82" rx="12" ry="7" transform="rotate(20 48 82)"/>
+  <ellipse cx="90" cy="80" rx="7" ry="10" transform="rotate(35 90 80)"/>
+  <ellipse cx="124" cy="86" rx="8" ry="6" transform="rotate(-40 124 86)"/>
+  <ellipse cx="28" cy="114" rx="11" ry="6" transform="rotate(-10 28 114)"/>
+  <ellipse cx="66" cy="118" rx="8" ry="6" transform="rotate(50 66 118)"/>
+  <ellipse cx="104" cy="116" rx="12" ry="7" transform="rotate(-25 104 116)"/>
+</svg>

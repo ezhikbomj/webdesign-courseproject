@@ -1,0 +1,66 @@
+.block {
+    position: relative;
+}
+
+.block-kicker,
+.block-title,
+.block-text {
+    margin: 0;
+}
+
+.block-btn {
+    border: 0;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+/* Главный экран */
+.block-actions {
+    display: flex;
+}
+
+/* Карточки */
+.block-card-title,
+.block-card-text {
+    margin: 0;
+}
+
+.block-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+/* Форма */
+.block-form,
+.block-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.block-input {
+    font: inherit;
+    color: inherit;
+}
+
+/* Шапка сайта */
+.block--header {
+    align-self: start;
+}
+
+.block--header .block-inner,
+.block-nav {
+    display: flex;
+    align-items: center;
+}
+
+.block-nav {
+    margin-left: auto;
+}
+
+.block-logo,
+.block-link {
+    color: inherit;
+    text-decoration: none;
+}

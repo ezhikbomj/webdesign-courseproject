@@ -1,0 +1,244 @@
+.style-brutal {
+    font-family: "IBM Plex Mono", monospace;
+    background: url("img/noise.svg"), #e4e3df;
+    background-blend-mode: multiply;
+    color: #111;
+}
+
+.style-brutal .block-kicker {
+    padding: 6px 0;
+    border-top: 3px solid #111;
+    border-bottom: 1px solid #111;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.style-brutal .block-title {
+    font-family: "Oswald", Arial, sans-serif;
+    font-weight: 700;
+    line-height: 0.86;
+    text-transform: uppercase;
+    color: #e10600;
+}
+
+.style-brutal .block-text {
+    font-size: 14px;
+}
+
+.style-brutal .block-btn {
+    padding: 14px 26px;
+    border: 2px solid #111;
+    background: #111;
+    color: #fff;
+    font-family: "Oswald", Arial, sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.style-brutal .block-btn:hover {
+    border-color: #e10600;
+    background: #e10600;
+}
+
+.style-brutal .block-btn--ghost {
+    background: none;
+    color: #111;
+}
+
+.style-brutal .block-btn--ghost:hover {
+    border-color: #111;
+    background: #111;
+    color: #fff;
+}
+
+/* Главный экран */
+.style-brutal.block--hero {
+    min-height: 460px;
+    box-sizing: border-box;
+    padding: 40px;
+}
+
+.style-brutal.block--hero::after {
+    content: "";
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    bottom: 0;
+    width: 52%;
+    background: url("img/brutal-building.webp") left bottom / contain no-repeat;
+}
+
+.style-brutal.block--hero .block-inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.style-brutal.block--hero .block-title {
+    max-width: 75%;
+    font-size: 80px;
+}
+
+.style-brutal.block--hero .block-body {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 420px;
+}
+
+.style-brutal.block--hero .block-actions {
+    gap: 12px;
+}
+
+/* Карточки */
+.style-brutal.block--cards {
+    padding: 40px;
+}
+
+.style-brutal.block--cards .block-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.style-brutal.block--cards .block-title {
+    max-width: 75%;
+    font-size: 64px;
+}
+
+.style-brutal .block-cards {
+    margin-top: 16px;
+    border-top: 3px solid #111;
+    counter-reset: card;
+}
+
+.style-brutal .block-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    border-bottom: 1px solid #111;
+    counter-increment: card;
+}
+
+.style-brutal .block-card + .block-card {
+    border-left: 1px solid #111;
+}
+
+.style-brutal .block-card::before {
+    content: counter(card, decimal-leading-zero);
+    font-family: "Oswald", Arial, sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+    color: #e10600;
+}
+
+.style-brutal .block-card-title {
+    font-family: "Oswald", Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.style-brutal .block-card-text {
+    font-size: 13px;
+}
+
+/* Форма */
+.style-brutal.block--form {
+    padding: 32px 40px;
+}
+
+.style-brutal.block--form .block-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.style-brutal.block--form .block-head {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.style-brutal.block--form .block-title {
+    font-size: 72px;
+}
+
+.style-brutal .block-form {
+    gap: 14px;
+    padding: 20px 24px;
+    border: 3px solid #111;
+    background: #fff;
+}
+
+.style-brutal .block-field {
+    gap: 6px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.style-brutal .block-input {
+    padding: 10px 12px;
+    border: 2px solid #111;
+    border-radius: 0;
+    background: #e4e3df;
+    font-size: 14px;
+    text-transform: none;
+    resize: vertical;
+}
+
+.style-brutal .block-input:focus {
+    outline: 3px solid #e10600;
+    outline-offset: -3px;
+}
+
+/* Шапка сайта */
+.style-brutal.block--header {
+    padding: 16px 40px;
+    border-bottom: 3px solid #111;
+}
+
+.style-brutal.block--header .block-inner {
+    gap: 32px;
+}
+
+.style-brutal .block-logo {
+    font-family: "Oswald", Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #e10600;
+}
+
+.style-brutal .block-nav {
+    gap: 4px;
+}
+
+.style-brutal .block-link {
+    padding: 6px 10px;
+    font-size: 13px;
+    text-transform: uppercase;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.style-brutal .block-link::before {
+    content: "[";
+}
+
+.style-brutal .block-link::after {
+    content: "]";
+}
+
+.style-brutal .block-link:hover {
+    background: #111;
+    color: #fff;
+}
+
+.style-brutal.block--header .block-btn {
+    padding: 10px 20px;
+}

@@ -1,0 +1,245 @@
+.style-y2k {
+    font-family: "Unbounded", Arial, sans-serif;
+    background: radial-gradient(ellipse 70% 60% at 50% 45%, rgba(18, 16, 90, 0.8), transparent 75%), url("img/y2k-cd.webp") center / cover;
+    color: #0d2420;
+}
+
+.style-y2k .block-kicker {
+    padding: 6px 12px;
+    background: #b8e62e;
+    font-family: "Press Start 2P", monospace;
+    font-size: 10px;
+}
+
+.style-y2k .block-title {
+    font-weight: 800;
+    line-height: 1;
+    background: linear-gradient(#fff, #e4ecef 38%, #7d9a97 50%, #f3f8f9 62%, #b9cccb);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(3px 3px 0 #0d2420) drop-shadow(3px 3px 0 #b8e62e);
+}
+
+.style-y2k .block-text {
+    padding: 10px 14px;
+    background: #0d2420;
+    color: #c8ff4d;
+    font-weight: 300;
+}
+
+.style-y2k .block-btn {
+    padding: 12px 26px;
+    border: 2px solid #0d2420;
+    border-radius: 999px;
+    background: #b8e62e;
+    color: #0d2420;
+    font-weight: 500;
+}
+
+.style-y2k .block-btn::after {
+    content: " >>";
+}
+
+.style-y2k .block-btn:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 3px 3px 0 #0d2420;
+}
+
+.style-y2k .block-btn--ghost {
+    background: linear-gradient(#fff, #e4ecef 38%, #7d9a97 50%, #f3f8f9 62%, #b9cccb);
+}
+
+.style-y2k .block-btn--ghost::after {
+    content: "";
+}
+
+/* Главный экран */
+.style-y2k.block--hero {
+    padding: 56px 64px;
+}
+
+.style-y2k.block--hero::after {
+    content: "";
+    position: absolute;
+    right: 5%;
+    bottom: 40px;
+    width: 130px;
+    height: 130px;
+    border: 2px solid #0d2420;
+    border-radius: 50%;
+    background: radial-gradient(circle, transparent 11%, #fff 12% 20%, transparent 21%), conic-gradient(#e8eef0, #b8e62e, #dde3e6, #7fa7a2, #f3f8f9, #ff6a00, #e8eef0);
+    box-shadow: 8px 8px 0 #0d2420;
+}
+
+.style-y2k.block--hero .block-inner,
+.style-y2k.block--hero .block-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+}
+
+.style-y2k.block--hero .block-title {
+    font-size: 64px;
+}
+
+.style-y2k.block--hero .block-text {
+    max-width: 520px;
+}
+
+.style-y2k.block--hero .block-actions {
+    gap: 12px;
+}
+
+/* Карточки */
+.style-y2k.block--cards {
+    padding: 56px 64px;
+}
+
+.style-y2k.block--cards .block-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+}
+
+.style-y2k.block--cards .block-title {
+    font-size: 48px;
+}
+
+.style-y2k .block-cards {
+    gap: 24px;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.style-y2k .block-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 22px;
+    border: 2px solid #0d2420;
+    border-radius: 20px;
+    background: linear-gradient(#fff, #e4ecef 38%, #b9cccb);
+    box-shadow: 6px 6px 0 #b8e62e;
+    text-align: left;
+}
+
+.style-y2k .block-card::before {
+    content: "";
+    width: 40px;
+    height: 40px;
+    border: 2px solid #0d2420;
+    border-radius: 50%;
+    background: radial-gradient(circle, transparent 11%, #fff 12% 20%, transparent 21%), conic-gradient(#e8eef0, #b8e62e, #dde3e6, #7fa7a2, #f3f8f9, #ff6a00, #e8eef0);
+}
+
+.style-y2k .block-card-title {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.style-y2k .block-card-text {
+    font-size: 13px;
+    font-weight: 300;
+}
+
+/* Форма */
+.style-y2k.block--form {
+    padding: 48px 64px;
+}
+
+.style-y2k.block--form .block-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.style-y2k.block--form .block-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.style-y2k.block--form .block-title {
+    font-size: 48px;
+}
+
+.style-y2k .block-form {
+    gap: 14px;
+    padding: 24px;
+    border: 2px solid #0d2420;
+    border-radius: 16px;
+    background: linear-gradient(#fff, #e4ecef 38%, #b9cccb);
+    box-shadow: 8px 8px 0 #0d2420;
+}
+
+.style-y2k .block-field {
+    gap: 8px;
+    font-family: "Press Start 2P", monospace;
+    font-size: 9px;
+    text-transform: uppercase;
+}
+
+.style-y2k .block-input {
+    padding: 10px 16px;
+    border: 2px solid #0d2420;
+    border-radius: 16px;
+    background: #fff;
+    font-family: "Unbounded", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    text-transform: none;
+    resize: vertical;
+}
+
+.style-y2k .block-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px #b8e62e;
+}
+
+.style-y2k .block-form .block-btn {
+    align-self: flex-start;
+}
+
+/* Шапка сайта */
+.style-y2k.block--header {
+    padding: 14px 32px;
+    background: #0d2420;
+}
+
+.style-y2k.block--header .block-inner {
+    gap: 32px;
+}
+
+.style-y2k .block-logo {
+    font-size: 22px;
+    font-weight: 800;
+    background: linear-gradient(#fff, #e4ecef 38%, #7d9a97 50%, #f3f8f9 62%, #b9cccb);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.style-y2k .block-nav {
+    gap: 8px;
+}
+
+.style-y2k .block-link {
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    color: #c8ff4d;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.style-y2k .block-link:hover {
+    background: #b8e62e;
+    color: #0d2420;
+}

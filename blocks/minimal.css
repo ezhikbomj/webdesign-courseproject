@@ -1,0 +1,218 @@
+.style-minimal {
+    font-family: "Inter", Arial, sans-serif;
+    background: #fff;
+    color: #111;
+}
+
+.style-minimal .block-kicker {
+    font-size: 13px;
+    color: #8a8a8a;
+}
+
+.style-minimal .block-title {
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.05em;
+}
+
+.style-minimal .block-title::after {
+    content: ".";
+    color: #e63b2e;
+}
+
+.style-minimal .block-text {
+    max-width: 420px;
+    color: #555;
+}
+
+.style-minimal .block-btn {
+    padding: 14px 28px;
+    background: #111;
+    color: #fff;
+    font-weight: 500;
+}
+
+.style-minimal .block-btn:hover {
+    background: #e63b2e;
+}
+
+.style-minimal .block-btn--ghost {
+    padding: 0 0 4px;
+    border-bottom: 1px solid #111;
+    background: none;
+    color: #111;
+}
+
+.style-minimal .block-btn--ghost::after {
+    content: " ->";
+}
+
+.style-minimal .block-btn--ghost:hover {
+    background: none;
+    color: #e63b2e;
+}
+
+/* Главный экран */
+.style-minimal.block--hero {
+    padding: 72px 64px;
+}
+
+.style-minimal.block--hero .block-inner {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 28px 32px;
+}
+
+.style-minimal.block--hero .block-title,
+.style-minimal.block--hero .block-body {
+    grid-column: 2;
+}
+
+.style-minimal.block--hero .block-title {
+    font-size: 72px;
+}
+
+.style-minimal.block--hero .block-body {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #111;
+}
+
+.style-minimal.block--hero .block-actions {
+    align-items: center;
+    gap: 24px;
+}
+
+/* Карточки */
+.style-minimal.block--cards {
+    padding: 56px 64px;
+}
+
+.style-minimal.block--cards .block-inner {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 28px 32px;
+}
+
+.style-minimal.block--cards .block-title,
+.style-minimal.block--cards .block-cards {
+    grid-column: 2;
+}
+
+.style-minimal.block--cards .block-title {
+    font-size: 48px;
+}
+
+.style-minimal .block-cards {
+    gap: 32px;
+}
+
+.style-minimal .block-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 20px;
+    border-top: 1px solid #111;
+}
+
+.style-minimal .block-card-title {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.style-minimal .block-card-text {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Форма */
+.style-minimal.block--form {
+    padding: 56px 64px;
+}
+
+.style-minimal.block--form .block-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+}
+
+.style-minimal.block--form .block-head {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.style-minimal.block--form .block-title {
+    font-size: 48px;
+}
+
+.style-minimal .block-form {
+    gap: 20px;
+}
+
+.style-minimal .block-field {
+    gap: 4px;
+    font-size: 13px;
+    color: #8a8a8a;
+}
+
+.style-minimal .block-input {
+    padding: 8px 0;
+    border: 0;
+    border-bottom: 1px solid #111;
+    background: none;
+    font-size: 16px;
+    color: #111;
+    resize: vertical;
+}
+
+.style-minimal .block-input:focus {
+    outline: none;
+    border-color: #e63b2e;
+}
+
+.style-minimal .block-form .block-btn {
+    align-self: flex-start;
+    margin-top: 8px;
+}
+
+/* Шапка сайта */
+.style-minimal.block--header {
+    padding: 24px 64px;
+    border-bottom: 1px solid #111;
+}
+
+.style-minimal.block--header .block-inner {
+    gap: 40px;
+}
+
+.style-minimal .block-logo {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+}
+
+.style-minimal .block-logo::after {
+    content: ".";
+    color: #e63b2e;
+}
+
+.style-minimal .block-nav {
+    gap: 32px;
+}
+
+.style-minimal .block-link {
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.style-minimal .block-link:hover {
+    color: #e63b2e;
+}
+
+.style-minimal.block--header .block-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+}
