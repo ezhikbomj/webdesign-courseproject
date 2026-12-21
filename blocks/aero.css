@@ -1,6 +1,6 @@
 .style-aero {
     font-family: "Nunito", Arial, sans-serif;
-    background: linear-gradient(90deg, rgba(8, 70, 140, 0.55), transparent 70%), url("img/aero-bg.webp") center / cover;
+    background: linear-gradient(90deg, rgba(8, 70, 140, 0.55), transparent 70%), url("../img/aero-bg.webp") center / cover;
     color: #08345c;
 }
 
@@ -61,7 +61,7 @@
     width: 240px;
     height: 246px;
     transform: translateY(-50%);
-    background: url("img/aero-fishbowl.webp") center / contain no-repeat;
+    background: url("../img/aero-fishbowl.webp") center / contain no-repeat;
 }
 
 .style-aero.block--hero .block-inner {
@@ -132,7 +132,7 @@
     width: 56px;
     height: 56px;
     margin-bottom: 4px;
-    background: url("img/aero-bubble.webp") center / contain no-repeat;
+    background: url("../img/aero-bubble.webp") center / contain no-repeat;
 }
 
 .style-aero .block-card-title {
@@ -161,7 +161,7 @@
     left: 40%;
     width: 90px;
     height: 90px;
-    background: url("img/aero-bubble.webp") center / contain no-repeat;
+    background: url("../img/aero-bubble.webp") center / contain no-repeat;
 }
 
 .style-aero.block--form .block-inner {
@@ -257,7 +257,7 @@
     content: "";
     width: 32px;
     height: 32px;
-    background: url("img/aero-bubble.webp") center / contain no-repeat;
+    background: url("../img/aero-bubble.webp") center / contain no-repeat;
 }
 
 .style-aero .block-nav {
